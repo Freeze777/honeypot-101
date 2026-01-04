@@ -17,9 +17,9 @@ const HoneypotCard = ({ image }) => {
       {/* The scraper sees a valid anchor tag with a href.
         If they request this href, we catch them.
       */}
-      <a href={image.url} className="photo-link">
+      <a href={image.url} className="photo-link" rel="nofollow">
          <h3>{image.title}</h3>
-         <img src={image.src} alt={image.title} />
+         <img src={image.src} alt={image.title} loading="lazy" />
       </a>
     </div>
   );

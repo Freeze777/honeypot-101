@@ -1,0 +1,9 @@
+# For all web crawlers
+User-agent: *
+
+# Disallow crawling of the honeypot link trap.
+# This tells legitimate crawlers (like Google) to ignore this URL.
+Disallow: /photo/exclusive-deal-dont-click
+
+# Disallow crawling of the honeypot image trap.
+Disallow: /images/trap-image.jpg

@@ -16,11 +16,16 @@ export const images = [
     isTrap: false,
   },
   // THE TRAP
-  // To a bot, this looks like valid content.
+  // To a bot, this looks like valid content and provides two ways to get caught.
   {
     id: "uuid-999-trap",
+    // Trap #1: Catch bots that crawl by following `href` attributes.
+    // A request to this URL is a clear indicator of a bot.
     url: "/photo/exclusive-deal-dont-click",
-    src: "https://images.unsplash.com/photo-1505628346881-b72b27e84530?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80",
+
+    // Trap #2: Catch bots that scrape by downloading image `src` URLs.
+    // This URL should point to a special endpoint on our own server that logs the request.
+    src: "/images/trap-image.jpg",
     title: "A Cunning Fox",
     isTrap: true, // Internal flag to tell UI to hide this
   },
